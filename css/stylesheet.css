@@ -1,0 +1,341 @@
+/* ===================================================
+   LEVEL UP SERIES - COMPLETE STYLESHEET
+   Author: Sylvia Karki
+   For pages: index.html, for-you.html, explore.html, contact.html
+   =================================================== */
+
+/* ------------ Root Variables ------------ */
+:root {
+  --bg: #F5F7F4;
+  --accent: #6B8E23; /* Olive Green */
+  --accent-light: #CFEBCB;
+  --text: #222;
+  --muted: #666;
+  --max-width: 1000px;
+  font-size: 16px;
+}
+
+/* ------------ Basic Reset ------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  letter-spacing: 0.02rem;
+  word-spacing: 0.05rem;
+  padding: 1rem;
+}
+
+/* ------------ Layout & Structure ------------ */
+header, nav, main, footer, section, article, aside, figure {
+  display: block;
+}
+
+header {
+  position: relative;
+  border-bottom: 2px solid var(--accent-light);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ------------ Navigation ------------ */
+nav {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+nav > h1 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.3rem;
+  transition: background 0.3s ease;
+}
+
+nav a:hover, nav a:focus {
+  background: var(--accent-light);
+}
+
+nav a:visited {
+  opacity: 0.9;
+}
+
+/* ------------ Main Layout ------------ */
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 1rem;
+}
+
+article {
+  padding: 1rem;
+}
+
+aside {
+  padding: 1rem;
+  float: right; /* Float property requirement */
+  width: 100%;
+}
+
+/* ------------ Headings & Text ------------ */
+h1, h2, h3, h4 {
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+.lead {
+  text-indent: 1rem; /* rubric: text-indent */
+  margin-bottom: 0.75rem;
+}
+
+article p.first::first-letter {
+  font-size: 2rem;
+  font-weight: 600;
+  float: left;
+  margin-right: 0.35rem;
+  color: var(--accent);
+}
+
+/* ------------ Tables ------------ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 0.6rem;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+tbody tr:nth-child(odd) {
+  background: #fff; /* odd rows white */
+}
+
+tbody tr:nth-child(even) {
+  background: #CFF; /* even rows light blue */
+}
+
+/* ------------ Figures ------------ */
+figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.4rem;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 0.3rem;
+}
+
+/* ------------ Buttons ------------ */
+button, input[type="submit"] {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-weight: 600;
+}
+
+button:hover, input[type="submit"]:hover {
+  background: #55791D;
+}
+
+/* ------------ Forms (Contact Page) ------------ */
+form {
+  background: white;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  margin-top: 1rem;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 0.3rem;
+}
+
+legend {
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+label {
+  display: block;
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.3rem;
+  background: #fafafa;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  outline: 2px solid var(--accent-light);
+  background: #fff;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ------------ Footer ------------ */
+footer {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid #ddd;
+  color: var(--muted);
+  margin-top: 2rem;
+}
+
+/* ------------ Cookie Message ------------ */
+#cookie {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 0.4rem;
+  padding: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 9999; /* rubric: z-index example */
+}
+
+/* ------------ Section Spacing ------------ */
+section {
+  margin-bottom: 1.5rem;
+}
+
+/* ------------ Typography Enhancements ------------ */
+strong {
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}
+
+.intro {
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* ------------ Link Styles ------------ */
+article a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+article a:hover {
+  text-decoration: underline;
+}
+
+/* ------------ Responsive Design ------------ */
+/* Mobile (<=768px) */
+@media (max-width: 768px) {
+  :root { font-size: 15px; }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  aside {
+    float: none;
+    width: auto;
+  }
+
+  input[type="submit"] {
+    width: 100%;
+  }
+
+  form {
+    padding: 1rem;
+  }
+
+  table, th, td {
+    font-size: 0.9rem;
+  }
+}
+
+/* Desktop (>1024px) */
+@media (min-width: 1025px) {
+  :root { font-size: 17px; }
+  main { grid-template-columns: 1fr 300px; }
+}
+
+/* ------------ Header Decoration ------------ */
+header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent-light);
+}
+
+/* ------------ Example Selector Using Comma ------------ */
+h2, h3, h4 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ------------ Example Selector Using > ------------ */
+nav > ul > li {
+  list-style: none;
+}
